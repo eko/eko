@@ -17,14 +17,14 @@ I'm Vincent. I work with open-source for so many years and I love to discover, c
 - [Optimizing build times with Bazel and Buildfarm](https://vincent.composieux.fr/article/optimize-build-times-with-bazel-and-buildfarm) (2 years ago)
 - [LLM with Ollama and similarity search with Qdrant, vector database](https://vincent.composieux.fr/article/llm-with-ollama-and-similarity-search-with-qdrant-vector-database) (2 years ago)
 - [Construct robust workflows with Temporal.io using Go](https://vincent.composieux.fr/article/construct-robust-workflows-with-temporal-using-go) (3 years ago)
-- [Authz: Authorization backend using ABAC and RBAC](https://vincent.composieux.fr/article/authz-authorisation-backend-using-rbac-and-abac) (3 years ago)
+- [Authz: Authorization backend using ABAC and RBAC](https://vincent.composieux.fr/article/authz-authorisation-backend-using-rbac-and-abac) (4 years ago)
 - [Dependency injection in Go with uber-go/fx](https://vincent.composieux.fr/article/dependency-injection-in-go-with-uber-go-fx) (4 years ago)
 
 #### 🔭  Latest releases I've contributed to
 
 
-- [eko/qc](https://github.com/eko/qc) ([v1.5.0](https://github.com/eko/qc/releases/tag/v1.5.0), 2 days ago) - A video quality control and VMAF-related ladder optimizer CLI and library
-- [eko/mcp-tiime](https://github.com/eko/mcp-tiime) ([v2.0.0](https://github.com/eko/mcp-tiime/releases/tag/v2.0.0), 5 days ago) - Tiime.fr MCP Server
+- [eko/qc](https://github.com/eko/qc) ([v1.5.0](https://github.com/eko/qc/releases/tag/v1.5.0), 3 days ago) - A video quality control and VMAF-related ladder optimizer CLI and library
+- [eko/mcp-tiime](https://github.com/eko/mcp-tiime) ([v2.0.0](https://github.com/eko/mcp-tiime/releases/tag/v2.0.0), 6 days ago) - Tiime.fr MCP Server
 - [archyl-com/cli](https://github.com/archyl-com/cli) ([v1.1.0](https://github.com/archyl-com/cli/releases/tag/v1.1.0), 1 month ago) - Archyl CLI. Your architecture, in the terminal.
 
 #### 💬  Feedback
