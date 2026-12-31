@@ -14,11 +14,11 @@ I'm Vincent. I work with open-source for so many years and I love to discover, c
 #### 📜  My recent blog posts
 
 
+- [Introducing qc: open-source video quality control and streaming ladders](https://vincent.composieux.fr/article/introducing-qc-open-source-video-quality-and-streaming-ladders) (3 months ago)
+- [Introducing Archyl: AI-powered architecture documentation for modern teams](https://vincent.composieux.fr/article/introducing-archyl-ai-powered-architecture-documentation) (11 months ago)
 - [Optimizing build times with Bazel and Buildfarm](https://vincent.composieux.fr/article/optimize-build-times-with-bazel-and-buildfarm) (2 years ago)
 - [LLM with Ollama and similarity search with Qdrant, vector database](https://vincent.composieux.fr/article/llm-with-ollama-and-similarity-search-with-qdrant-vector-database) (2 years ago)
 - [Construct robust workflows with Temporal.io using Go](https://vincent.composieux.fr/article/construct-robust-workflows-with-temporal-using-go) (3 years ago)
-- [Authz: Authorization backend using ABAC and RBAC](https://vincent.composieux.fr/article/authz-authorisation-backend-using-rbac-and-abac) (4 years ago)
-- [Dependency injection in Go with uber-go/fx](https://vincent.composieux.fr/article/dependency-injection-in-go-with-uber-go-fx) (4 years ago)
 
 #### 🔭  Latest releases I've contributed to
 
